@@ -3,7 +3,8 @@ id: regexeval-2026
 name: "Regex evaluation study"
 description: "Reproducible evaluation of generated regex behavior, equivalence, and safety."
 kind: study
-status: completed
+status: archived
+reason: "The study is complete. Archived read-only on 2026-12-26; the published article, results and links stay up."
 repository: https://github.com/plicara/regexeval-2026
 python:
   - .
