@@ -1,5 +1,7 @@
 # regexeval-2026
 
+> **Status (2026-12-26): archived.** The study is complete and this repository is read-only.
+
 > ### Status, 2026-08-20 — the figures below are the corrected ones
 >
 > **The name is wrong: this is a study, not a leaderboard.**
